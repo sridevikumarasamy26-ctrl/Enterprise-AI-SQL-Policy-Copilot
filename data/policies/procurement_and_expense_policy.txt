@@ -1,0 +1,13 @@
+CORPORATE PROCUREMENT & EXPENSE COMPLIANCE POLICY (DOC-ID: FIN-2026-01)
+
+Section 1.1: Approval Authority Thresholds
+All vendor purchases and employee expenses require formal sign-off prior to payment:
+- Expenses under $5,000 require direct Department Manager approval.
+- Expenses between $5,000 and $25,000 require Regional Director approval and two vendor quotes.
+- Expenses exceeding $25,000 require VP Finance sign-off and formal Procurement Committee review.
+
+Section 1.2: Split-Invoicing Prohibition
+Splitting a single purchase or vendor contract into multiple smaller invoices to bypass approval thresholds is strictly prohibited and triggers an immediate Internal Audit investigation.
+
+Section 1.3: Reimbursement & Payment Terms
+Standard vendor payment terms are Net-30 days. Employee expense claims must be submitted within 30 calendar days of the transaction date with itemized receipts attached for any expense over $50.

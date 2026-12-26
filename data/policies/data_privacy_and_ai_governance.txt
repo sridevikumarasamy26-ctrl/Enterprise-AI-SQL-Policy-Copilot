@@ -1,0 +1,10 @@
+ENTERPRISE DATA PRIVACY & AI GOVERNANCE POLICY (DOC-ID: SEC-2026-04)
+
+Section 2.1: Personally Identifiable Information (PII) Protection
+Customer names, tax IDs, bank details, and contact records are classified as Restricted Data. Exporting raw PII to unencrypted local drives or personal email accounts is strictly forbidden.
+
+Section 2.2: Generative AI & External LLM Usage
+Employees must never paste confidential client contracts, financial statements, or proprietary source code into public external AI tools. Only approved internal enterprise copilots with zero data-retention guarantees may be used.
+
+Section 2.3: Record Retention & SOC2 Audit Logging
+All financial transactions, vendor invoices, and database access logs must be retained for a minimum of 7 years to comply with statutory and SOC2 Type II audit requirements.
